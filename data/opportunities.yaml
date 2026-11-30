@@ -388,3 +388,96 @@
     - AI agents / MCP
     - open-source software
   notes: "Proposals address one sub-area: (1) cloud-native format and ARCO tooling, (2) metadata into knowledge / discovery layer, (3) machine-actionable data for AI agents. PI must not be in ESIP elected leadership or ESIP-funded in the past year; civil servants can be PI/Co-I but cannot receive funds. No deadline time given on the page."
+
+- id: serdp-core-fy2028
+  title: SERDP Core Solicitation FY 2028 (BAA W912HQ27S0001)
+  funder: DoD Strategic Environmental Research and Development Program (SERDP)
+  url: https://serdp-estcp.mil/newsitems/details/1ad2a7c0-025e-4502-b82e-38b17f5188ed/serdp-releases-fy-2028-core-solicitation
+  deadline: 2027-01-07
+  deadline_time: "14:00"
+  timezone: America/New_York
+  amount_note: A consultant summary says SERDP expects multiple awards totaling about $10,000,000. Award size and duration per project are Check source.
+  domain: Defense environmental research - water and stormwater resilience
+  keywords:
+    - federal
+    - DoD
+    - SERDP
+    - stormwater
+    - water resilience
+    - hydrologic modeling
+    - flood vulnerability
+    - broad agency announcement
+  notes: "Added 2026-11-30. Not rolling. Pre-proposals are due 2027-01-07 at 2:00 pm ET through SEMS. SERDP's release page confirms this date. A consultant summary says the pre-proposal is 5 pages, full proposals are by invitation only and due 2027-03-12, and awards are expected in June 2028. SERDP also lists a separate SEED pre-proposal date of 2027-03-11 for smaller exploratory projects. The call has 9 research needs. Three cover water and stormwater. No flood or hydrologic modeling need was confirmed, so read the full Statements of Need before starting. Eligibility: the non-federal sector, including universities, through SAM.gov. Fit: partial. Past SERDP projects built coupled hydrologic and 2D hydrodynamic flood vulnerability frameworks for DoD sites, which matches the coupled modeling work. Apply only if a need matches. Source check: the official SERDP page was not opened directly. Details come from search results quoting it."
+
+- id: noaa-oar-baa-2027-33939
+  title: FY 2027-2029 Broad Agency Announcement (BAA), Oceanic and Atmospheric Research (OAR)
+  funder: NOAA Oceanic and Atmospheric Research (OAR)
+  url: https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355324
+  deadline: 2028-09-30
+  amount_note: No funds are set aside for this BAA. Funding depends on appropriations. Award size and duration are Check source.
+  domain: Earth system science - weather, climate and hazards research
+  keywords:
+    - federal
+    - NOAA
+    - OAR
+    - rolling
+    - broad agency announcement
+    - flood forecasting
+    - hydrology
+    - machine learning
+  notes: "Added 2026-11-30. Rolling: yes. Opportunity NOAA-OAR-BAA-2027-33939, assistance listing 11.015. The Simpler.Grants.gov listing shows it posted around 2026-10-20 and open. The announcement PDF gives a final submission deadline of 2028-09-30. The listing shows a close date of 2029-09-30, so confirm which applies. Third-party summaries list consideration cutoffs of 2027-03-31 for FY27 and 2028-03-31 for FY28. These are not confirmed. The BAA funds research that NOAA competitive programs do not cover. Work inside an open NOAA competition is not funded here. A data management plan of up to 2 pages is required. Eligibility: universities are eligible. Federal organizations are not. Fit: flood and water forecasting, AI for Earth system science and Earth observation work, if the topic is not in a current NOAA competition. Source check: the Grants.gov announcement was not opened directly. Details come from search results quoting it."
+
+- id: nairr-pilot-allocations
+  title: NAIRR Pilot resource allocation requests (AI compute)
+  funder: National Science Foundation, National AI Research Resource Pilot
+  url: https://nairrpilot.org/opportunities/allocations
+  deadline: 2027-12-31
+  amount_note: Compute and AI resources, not cash. Projects are meant to finish within 12 months. Resource amounts are Check source.
+  domain: AI research infrastructure - GPU compute
+  keywords:
+    - federal
+    - NSF
+    - rolling
+    - GPU compute
+    - AI for Earth science
+    - hydrologic foundation models
+    - high-performance computing
+    - allocation
+  notes: "Added 2026-11-30. Rolling: yes. The date above is a placeholder, not a due date. University research-computing pages say proposals are accepted at any time, run under 3 pages, and are reviewed about monthly. A faster start-up track gives capped awards. The research must have an AI component. The PI must work through an eligible organization based in the US. Status check: NSF named an Operations Center (SDSC and TACC) in September 2026, so the request process may change. Confirm on nairrpilot.org before applying. Fit: GPU training and benchmarking for hydrologic foundation models, deep learning flood forecasting and agentic AI for hydrology. Source check: nairrpilot.org was not opened directly."
+
+- id: aws-cloud-credit-for-research
+  title: AWS Cloud Credit for Research
+  funder: Amazon Web Services
+  url: https://aws.amazon.com/research-credits
+  deadline: 2027-12-31
+  amount_note: AWS credits, not cash. One guide says students are capped at $5,000 and faculty are not capped. Credits are time-limited, and one guide says they last 1 year. Check source.
+  domain: Cloud computing - research credits
+  keywords:
+    - non-federal
+    - industry
+    - Amazon
+    - rolling
+    - cloud credits
+    - Earth observation
+    - Zarr
+    - GPU compute
+  notes: "Added 2026-11-30. Rolling: yes. The date above is a placeholder, not a due date. Eligibility per university pages: full-time faculty, research staff and graduate students at accredited research institutions. Review times vary by source, from about 30 to 120 days. Fit: cloud pipelines for Sentinel-1, HLS and NISAR flood mapping, Zarr and xarray workflows and GPU training for hydrologic models. Source check: the AWS page was not opened directly. Terms come from university pages and search results, so confirm them on the AWS page."
+
+- id: nhc-quick-response-research
+  title: Quick Response Research Award Program - rolling, no deadline
+  funder: Natural Hazards Center, University of Colorado Boulder
+  url: https://hazards.colorado.edu/research/quick-response-program/overview
+  deadline: 2027-12-31
+  amount_max: 5000
+  currency: USD
+  amount_note: The overview says up to $5,000 per award. The FAQ says collaborative awards are capped at $5,000 and individual awards at $2,500. Confirm the current cap. Funds pay for fieldwork, datasets, participant costs and dissemination.
+  domain: Disaster research - post-event data collection
+  keywords:
+    - non-federal
+    - CU Boulder
+    - rolling
+    - disaster research
+    - flood impacts
+    - post-event data
+    - cascading hazards
+  notes: "Added 2026-11-30. Rolling: yes. Proposals are accepted until funds are exhausted. The date above is a placeholder, not a due date. The program funds quick field studies after a disaster. Data collection cannot start until the award is activated and human subjects approval is in place. Eligibility: the lead researcher must be at an academic institution in a US state, territory or tribal nation. Fit: small, fast support for post-flood data on impacts, flash floods in parks or cascading hazards. The separate Health and Extreme Weather program is already tracked. Source check: the page was not opened directly. Details come from search results quoting it."
