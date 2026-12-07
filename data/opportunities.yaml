@@ -481,3 +481,100 @@
     - post-event data
     - cascading hazards
   notes: "Added 2026-11-30. Rolling: yes. Proposals are accepted until funds are exhausted. The date above is a placeholder, not a due date. The program funds quick field studies after a disaster. Data collection cannot start until the award is activated and human subjects approval is in place. Eligibility: the lead researcher must be at an academic institution in a US state, territory or tribal nation. Fit: small, fast support for post-flood data on impacts, flash floods in parks or cascading hazards. The separate Health and Extreme Weather program is already tracked. Source check: the page was not opened directly. Details come from search results quoting it."
+
+- id: doe-genesis-platform-rd-partnerships-2027
+  title: Genesis Mission Platform R&D Partnerships Program
+  funder: U.S. Department of Energy, Office of Science (ASCR), managed by TechWerx
+  url: https://www.energy.gov/node/4861688
+  deadline: 2027-01-15
+  deadline_time: "17:00"
+  timezone: America/New_York
+  amount_max: 2000000
+  currency: USD
+  amount_note: Up to $20,000,000 in total. DOE expects individual awards of up to $2,000,000. Duration is Check source. One summary says awards are fixed-price and paid when milestones are met.
+  domain: AI for science - computational modeling and data infrastructure
+  keywords:
+    - federal
+    - DOE
+    - Genesis Mission
+    - AI for science
+    - computational modeling
+    - data infrastructure
+    - hydrologic foundation models
+    - consortium
+  notes: "Added 2026-12-07. Not rolling. DOE announced the call on 2026-12-02. ASCR funds it and TechWerx manages it. Awardees contract with TechWerx through its parent, RTI International. Projects must advance existing AI, data infrastructure or computational modeling capabilities so they can plug into the Genesis Mission Platform. Integration with the American Science Cloud counts. Awardees are expected to join consortium working groups. Eligibility: press coverage says companies, universities and nonprofits can apply. Each application needs a lead institution and at least one collaborating institution. One institution may lead one proposal. Applicants need not be consortium members now but must join before an award. Check source for the exact rules. Deadline check: the date 2027-01-15 and the 5 pm ET time come from a CASRAI summary. The DOE announcement text did not show a date, so confirm it first. Selections are expected in early 2027. Source check: the official pages could not be fetched in this session. Details come from search results that quote DOE and from CASRAI and R&D World. Fit: partial. A hydrologic foundation model, a GPU-native flood simulator or a physics-consistency benchmark could be offered as a platform capability, with a partner institution. Only about five weeks remain."
+
+- id: nsf-26-509-idss-2027
+  title: Integrated Data Systems and Services (IDSS)
+  funder: National Science Foundation
+  url: https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services/nsf26-509/solicitation
+  deadline: 2027-07-27
+  deadline_time: "17:00"
+  timezone: America/Denver
+  amount_note: One listing shows Category II awards from $500,000 to $30,000,000, with about $60,000,000 for about nine awards. Category I and III amounts and all durations are Check source.
+  domain: Research data infrastructure - AI-ready data systems
+  keywords:
+    - federal
+    - NSF
+    - data infrastructure
+    - cyberinfrastructure
+    - AI-ready data
+    - Earth observation
+    - Zarr
+    - high-performance computing
+  notes: "Added 2026-12-07. Not rolling. Solicitation NSF 26-509. The 2026 deadline (2026-07-28) has passed. NSF webinar slides say Categories I, II and III are due on the fourth Tuesday of July each year, which gives 2027-07-27. One page lists the yearly repeat only for Categories I and III, so confirm Category II. Category II projects should build on an established project with defined capabilities, systems and services. Proposals must show need for data-intensive and AI-driven research and use existing cyberinfrastructure. A person may be PI, co-PI or senior personnel on at most one proposal across Categories I and II per deadline. CU Boulder ran an internal limited-submission round in 2026 with an internal deadline of 2026-04-27. Expect a similar early internal date and check the Research & Innovation Office page. Eligibility: Check source. Source check: the official page could not be fetched in this session. Details come from search results that quote nsf.gov and university pages. Fit: partial. It fits a shared system for AI-ready flood and Earth observation data (Sentinel-1, HLS, MRMS, Zarr) with a clear user community. It does not fit a single-lab modeling project."
+
+- id: nsf-dcl-26-023-genesis-mission
+  title: "Dear Colleague Letter: Unleashing a New Age of AI-Enabled Scientific Discovery through the Genesis Mission (NSF 26-023) - rolling, no deadline"
+  funder: National Science Foundation
+  url: https://www.nsf.gov/funding/opportunities/dcl-unleashing-new-age-ai-enabled-scientific-discovery-through
+  deadline: 2027-12-31
+  amount_note: No separate funding. Awards come from the NSF program that receives the proposal. Check that program's solicitation.
+  domain: Artificial intelligence - AI-enabled scientific discovery
+  keywords:
+    - federal
+    - NSF
+    - rolling
+    - Genesis Mission
+    - AI for Earth science
+    - deep learning
+    - agentic AI
+    - NAIRR
+  notes: "Added 2026-12-07. Rolling: yes. The date above is a placeholder, not a due date. A reference site dates the letter 2026-07-22. The letter does not create a program. Proposers submit to an open NSF funding opportunity and start the proposal title with 'Genesis Mission:', then follow any guidance in that solicitation. Funded projects can apply for NAIRR and Genesis Mission platform resources. Questions: GenesisMissionNSF@nsf.gov, per a reference site. Check source for the letter's expiration date. Eligibility follows the target solicitation. Source check: the official page could not be fetched in this session. Details come from search results that quote nsf.gov and from CASRAI. Fit: AI for Earth system science. Pair it with GEO Core or AI Datasets, both already tracked, for hydrologic foundation models, agentic AI for hydrology or benchmarks that test whether AI hydrologic models obey physics."
+
+- id: nih-hew-highlighted-topic
+  title: Health and Extreme Weather (HEW) highlighted topic - apply through NIH parent announcements
+  funder: National Institutes of Health (NIEHS and other institutes)
+  url: https://grants.nih.gov/funding/find-a-fit-for-your-research/highlighted-topics/69
+  deadline: 2028-05-01
+  amount_note: No set-aside funding. Award size depends on the NIH parent announcement and mechanism, such as R01, R21 or R03. Check source.
+  domain: Flood impacts - public health
+  keywords:
+    - federal
+    - NIH
+    - NIEHS
+    - rolling
+    - extreme weather
+    - public health
+    - flood impacts
+    - disasters
+    - parent announcement
+  notes: "Added 2026-12-07. Rolling: yes. The date above is the topic expiration reported by NIH, not a due date. NIH says a highlighted topic is not a funding opportunity. Apply to an open NIH parent announcement and follow its due dates. Check source for the current parent announcements and dates. Dates conflict across sources. NIH lists a post date of 2026-09-11 and an expiration of 2028-05-01. A blog gives 2026-09-01. An older posting described a start in May 2026. NIEHS says about thirteen NIH institutes, centers and offices signed on. NIEHS also lists a separate time-sensitive research topic for disasters. It encourages R21 projects with clear time sensitivity, so confirm its status. Eligibility follows the parent announcement. Check source. Source check: grants.nih.gov could not be fetched in this session. Details come from search results that quote NIH and NIEHS pages and a third-party blog. Fit: flood impacts on public health. It complements the Natural Hazards Center awards already tracked. A project would pair flood extent and depth maps with health data and likely needs a public health partner."
+
+- id: nsf-access-allocations
+  title: NSF ACCESS allocations (Explore, Discover, Accelerate, Maximize) - rolling, no deadline
+  funder: National Science Foundation, ACCESS program
+  url: https://allocations.access-ci.org/allocations-policy
+  deadline: 2027-12-31
+  amount_note: Compute, storage and AI resources, not cash. Limits for each tier are Check source. Secondary sources disagree on credit ceilings.
+  domain: Research computing - GPU and HPC allocations
+  keywords:
+    - federal
+    - NSF
+    - rolling
+    - GPU compute
+    - high-performance computing
+    - allocation
+    - hydrologic foundation models
+    - Zarr
+  notes: "Added 2026-12-07. Rolling: yes for Explore, Discover and Accelerate. The date above is a placeholder, not a due date. Secondary sources say these three tiers take requests at any time. Maximize is the competitive tier. Its windows come about every six months. The 2026 window ran from 2026-06-15 to 2026-07-31. The next Maximize window is Check source. Eligibility: Check source. Source check: the official ACCESS pages could not be fetched in this session. Details come from search results and from secondary guides, so confirm the tier rules on the ACCESS site. Fit: GPU time for the GPU-native 2D hydraulic code, training for hydrologic foundation models and large Zarr and xarray workflows. It complements the NAIRR Pilot entry already tracked."
