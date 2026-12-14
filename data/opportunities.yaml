@@ -578,3 +578,60 @@
     - hydrologic foundation models
     - Zarr
   notes: "Added 2026-12-07. Rolling: yes for Explore, Discover and Accelerate. The date above is a placeholder, not a due date. Secondary sources say these three tiers take requests at any time. Maximize is the competitive tier. Its windows come about every six months. The 2026 window ran from 2026-06-15 to 2026-07-31. The next Maximize window is Check source. Eligibility: Check source. Source check: the official ACCESS pages could not be fetched in this session. Details come from search results and from secondary guides, so confirm the tier rules on the ACCESS site. Fit: GPU time for the GPU-native 2D hydraulic code, training for hydrologic foundation models and large Zarr and xarray workflows. It complements the NAIRR Pilot entry already tracked."
+
+- id: nasa-roses25-a17-hydrosphere
+  title: ROSES-2025 A.17 Hydrosphere (Step-2 proposals)
+  funder: NASA Science Mission Directorate, Earth Science Division
+  url: https://science.nasa.gov/researchers/solicitations/roses-2025/amendment-72-new-opportunity-a-17-hydrosphere/
+  deadline: 2027-01-28
+  amount_note: Check source for award size and duration.
+  domain: Hydrology - terrestrial hydrology and Earth observation
+  keywords:
+    - federal
+    - NASA
+    - hydrology
+    - terrestrial hydrology
+    - precipitation
+    - Earth observation
+    - flood modeling
+    - two-step proposal
+  notes: "Added 2026-12-14. Not rolling. Added by ROSES-2025 Amendment 72. Step-1 proposals were due 2026-10-08. Step-2 proposals are due 2027-01-28. NASA returns without review any Step-2 proposal that has no on-time Step-1, so this only helps if a Step-1 was filed. Check that first. A later corrections notice keeps the 2027-01-28 date and changes text in Subelement 2. NASA also posted a pre-submission briefing deck. NASA describes the element as covering ocean physics, terrestrial hydrology and precipitation science. Eligibility: Check source for US university PI rules. Source check: science.nasa.gov and NSPIRES could not be fetched in this session. Details come from search results that quote NASA pages. Check source for the NSPIRES link and program element number. Fit: partial. Terrestrial hydrology and precipitation science match hydrologic simulation and Earth observation based flood work. The results showed no flood-specific language, so read the element text before committing."
+
+- id: nih-niehs-time-sensitive-research-topic
+  title: Time-Sensitive Research Opportunities in Environmental Health Sciences (highlighted topic) - apply through NIH announcements
+  funder: National Institutes of Health (NIEHS)
+  url: https://grants.nih.gov/funding/find-a-fit-for-your-research/highlighted-topics/98
+  deadline: 2028-08-10
+  amount_note: No set-aside funding. Award size depends on the NIH announcement and mechanism, such as R21. Check source.
+  domain: Flood impacts - public health and disaster research
+  keywords:
+    - federal
+    - NIH
+    - NIEHS
+    - rolling
+    - R21
+    - time-sensitive research
+    - disasters
+    - flood impacts
+    - environmental health
+  notes: "Added 2026-12-14. Rolling: yes. The date above is the topic expiration, not a due date. Search results report a post date of 2026-08-10 and an expiration of 2028-08-10. Confirm both. NIH says a highlighted topic is not a funding opportunity. Apply to an open NIH announcement and follow its due dates. NIEHS encourages exploratory and developmental projects, for example R21, with clear time sensitivity. The typical case is an unpredictable event that gives a short window to collect samples or environmental data. An earlier NIEHS announcement, RFA-ES-25-003, used this approach. Check source for any current announcement. Eligibility follows the announcement. Check source. Source check: grants.nih.gov could not be fetched in this session. Details come from search results that quote NIH and NIEHS pages. Fit: flood impacts on public health. It suits fast data collection after a flood, such as flood extent and depth maps matched to exposure or health data. A project likely needs a public health or environmental health partner. It adds to the Health and Extreme Weather topic already tracked."
+
+- id: anthropic-ai-for-science
+  title: Anthropic AI for Science Program (API credits) - rolling, monthly review
+  funder: Anthropic
+  url: https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program
+  deadline: 2027-12-31
+  amount_max: 50000
+  currency: USD
+  amount_note: API credits, not cash. Up to $50,000 in credits per project, per a later Anthropic post. An older support page said up to $20,000 for 6 months. Credits work for API use only and do not apply to the Claude web app. Check source for the current cap.
+  domain: Artificial intelligence - research credits
+  keywords:
+    - non-federal
+    - industry
+    - Anthropic
+    - rolling
+    - API credits
+    - LLMs for hydrology
+    - agentic AI
+    - AI for Earth science
+  notes: "Added 2026-12-14. Rolling: yes. The date above is a placeholder, not a due date. Applications go through an online form. Anthropic reviews them on the first Monday of each month, so the next review is 2027-01-04. Eligibility: researchers at research institutions. One Anthropic page says the program has a particular focus on biology and life sciences. A later post says any researcher can apply. Check source. A shared lab gets credits under one organization ID. Source check: the official pages could not be fetched in this session. Details come from search results that quote anthropic.com and support.claude.com pages. Fit: LLMs and agentic AI for hydrology, such as agents that run flood models or build Earth observation flood maps. The life sciences focus may weigh against a hydrology project, so state the scientific impact clearly."
