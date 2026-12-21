@@ -635,3 +635,42 @@
     - agentic AI
     - AI for Earth science
   notes: "Added 2026-12-14. Rolling: yes. The date above is a placeholder, not a due date. Applications go through an online form. Anthropic reviews them on the first Monday of each month, so the next review is 2027-01-04. Eligibility: researchers at research institutions. One Anthropic page says the program has a particular focus on biology and life sciences. A later post says any researcher can apply. Check source. A shared lab gets credits under one organization ID. Source check: the official pages could not be fetched in this session. Details come from search results that quote anthropic.com and support.claude.com pages. Fit: LLMs and agentic AI for hydrology, such as agents that run flood models or build Earth observation flood maps. The life sciences focus may weigh against a hydrology project, so state the scientific impact clearly."
+
+- id: nih-hew-research-hubs-u54-rfa-es-28-002
+  title: Health and Extreme Weather Solutions-Focused Research Hubs (U54), RFA-ES-28-002 (forecast)
+  funder: National Institutes of Health (NIEHS)
+  url: https://simpler.grants.gov/opportunity/ab6fa3f9-5b5d-4fdf-9f6f-1e4b8752dfcb
+  deadline: 2027-01-29
+  amount_note: Forecast only. A third-party article reports about $18 million in total for roughly six hubs. A listing reports up to $2 million per hub. Check source for award size and duration.
+  domain: Flood impacts - public health and disaster research
+  keywords:
+    - federal
+    - NIH
+    - NIEHS
+    - U54
+    - cooperative agreement
+    - extreme weather
+    - flooding
+    - public health
+    - research hubs
+  notes: "Added 2026-12-21. Not rolling. This is a forecast, not a posted NOFO. The Grants.gov forecast gives a post date of 2026-11-27 and an application due date of 2027-01-29. I could not confirm that the NOFO has posted, so the due date may move. Check the NIH Guide and Grants.gov first. The hubs would study health effects of extreme weather and cumulative exposures, including flooding, wildfire smoke and extreme heat. NIEHS plans hubs in different US regions, each focused on regional weather risks. Each hub combines research, capacity building and community and public health translation. A U54 is a cooperative agreement with substantial NIH staff involvement. Eligibility: Check source for institution type and PI rules. A companion forecast, RFA-ES-28-003, covers a Research Coordination and Data Center (U2C). It shows no due date yet. Source check: grants.nih.gov and simpler.grants.gov could not be fetched in this session. Details come from search results that quote NIH, NIEHS and Grants.gov pages. Fit: flood impacts on public health. A project could pair Flood Lab flood extent and depth products with a health or exposure partner. A public health partner is likely needed. Decide early whether to lead a component or join a regional team."
+
+- id: google-cloud-research-credits
+  title: Google Cloud Research Credits - rolling
+  funder: Google (Google Cloud)
+  url: https://edu.google.com/programs/credits/research/
+  deadline: 2027-12-31
+  amount_max: 5000
+  currency: USD
+  amount_note: Google Cloud credits, not cash. Faculty and postdocs are eligible for one award of up to $5,000, per Google support pages. PhD students can get up to $1,000 per year. Credits expire. One Google deck says 12 months. Check source for current caps.
+  domain: Cloud computing - research credits
+  keywords:
+    - non-federal
+    - industry
+    - Google
+    - rolling
+    - cloud credits
+    - Earth observation
+    - Zarr
+    - GPU compute
+  notes: "Added 2026-12-21. Rolling: yes. The date above is a placeholder, not a due date. Google's application guidelines, as quoted in search results, say applications are accepted on an ongoing basis. Check source. Eligibility: faculty, postdocs and PhD students at accredited institutions and eligible nonprofit research institutions in approved countries. Check source for the country list. An applicant needs a research proposal, a cost estimate from the pricing calculator and a Google Cloud billing account. A faculty member can apply once. Fit: cloud pipelines for Sentinel-1, HLS and NISAR flood mapping, Zarr and xarray workflows and small GPU training runs. The award is small. It complements the AWS credits entry already tracked. Source check: the Google pages could not be fetched in this session. Details come from search results that quote Google pages, so confirm the terms on the program page."
