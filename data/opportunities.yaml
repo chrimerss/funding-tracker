@@ -674,3 +674,24 @@
     - Zarr
     - GPU compute
   notes: "Added 2026-12-21. Rolling: yes. The date above is a placeholder, not a due date. Google's application guidelines, as quoted in search results, say applications are accepted on an ongoing basis. Check source. Eligibility: faculty, postdocs and PhD students at accredited institutions and eligible nonprofit research institutions in approved countries. Check source for the country list. An applicant needs a research proposal, a cost estimate from the pricing calculator and a Google Cloud billing account. A faculty member can apply once. Fit: cloud pipelines for Sentinel-1, HLS and NISAR flood mapping, Zarr and xarray workflows and small GPU training runs. The award is small. It complements the AWS credits entry already tracked. Source check: the Google pages could not be fetched in this session. Details come from search results that quote Google pages, so confirm the terms on the program page."
+
+- id: doe-ecrp-fy2027-de-foa-0003666
+  title: Early Career Research Program (ECRP), FY 2027 (DE-FOA-0003666)
+  funder: U.S. Department of Energy, Office of Science
+  url: https://science.osti.gov/grants/FOAs/FOAs/2027/DE-FOA-0003666
+  deadline: 2027-01-28
+  deadline_time: "17:00"
+  timezone: America/New_York
+  amount_note: DOE anticipates about $92.5 million in total, with a five-year project period. Award size per project is Check source. DOE's release says about 100 awards. A third-party blog says 60 to 70. Check source.
+  domain: Earth system science - early career
+  keywords:
+    - federal
+    - DOE
+    - early career
+    - Biological and Environmental Research
+    - Advanced Scientific Computing Research
+    - Earth system modeling
+    - hydrology
+    - machine learning
+    - high-performance computing
+  notes: "Added 2026-12-28. Not rolling. The date above is the required pre-application, due 2027-01-28 at 5:00 pm Eastern. The full application is due 2027-04-01 at 11:59 pm Eastern. Part 1 also lists a pre-application response date of 2027-02-25. DOE planned an informational webinar for 2027-01-14 at 3:00 pm Eastern. DOE announced the call on 2026-12-22. Eligibility: US institutions of higher education, DOE national labs and Office of Science user facilities. One secondary source says the PI generally needs a relevant doctorate on or after 2016-01-01, with extensions for major life events. Check source for the exact PI rules and for the research topics each program office lists. Source check: science.osti.gov could not be fetched in this session. Details come from search results that quote the DOE Office of Science page, the Part 1 notice and a DOE release. Fit: early-career vehicle for hydrologic simulation, coupled hydrologic-hydraulic modeling and AI for Earth system science. It could also suit GPU-native 2D hydraulic simulation under the high-performance computing and AI topics. Confirm that the BER or ASCR topics cover this work. Zhi already has DOE funding, so check the rules on overlap."
